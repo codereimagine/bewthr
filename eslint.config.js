@@ -18,5 +18,10 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
     },
+    linterOptions: {
+      // A suppression that no longer suppresses anything fails lint, so a
+      // workaround is removed as soon as the upstream rule is fixed.
+      reportUnusedDisableDirectives: 'error',
+    },
   },
 ])
