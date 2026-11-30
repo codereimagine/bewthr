@@ -47,6 +47,7 @@ const DAY_NIGHT_BY_CODE: Record<number, [IconComponent, IconComponent]> = {
 }
 
 // Codes whose icon is the same regardless of day/night (precipitation forms).
+// eslint-disable-next-line react-refresh/only-export-components -- a lookup table, not a component: plugin 0.5.7+ treats any capitalised object of components as a compound component; never rendered, not exported
 const ICONS_BY_CODE: Record<number, IconComponent> = {
   3:  Overcast, // overcast is overcast day or night — no sun/moon
   51: Drizzle,
